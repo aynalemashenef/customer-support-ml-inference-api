@@ -1,0 +1,24 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# AWS credentials and secrets
+.aws/
+.env
+.env.*
+*.pem
+*.key
+
+# Model artifacts and large files
+*.tar.gz
+*.joblib
+*.pkl
+
+# Temporary files
+.DS_Store
+*.log
