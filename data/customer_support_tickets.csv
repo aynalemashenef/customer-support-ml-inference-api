@@ -1,0 +1,49 @@
+message,category
+I was charged twice for my subscription,Billing
+My credit card payment was declined,Billing
+I need a refund for an incorrect charge,Billing
+Why is my monthly bill higher this month?,Billing
+I cannot download my payment receipt,Billing
+Please update my billing information,Billing
+I was charged after cancelling my plan,Billing
+My invoice contains an incorrect amount,Billing
+How can I change my payment method?,Billing
+I want to dispute a transaction on my account,Billing
+My subscription payment was processed twice,Billing
+I need a copy of my latest invoice,Billing
+The application keeps crashing when I open it,Technical Support
+The website displays an internal server error,Technical Support
+My application is running very slowly,Technical Support
+I cannot upload files to the platform,Technical Support
+The mobile app freezes during startup,Technical Support
+I receive an error when saving my changes,Technical Support
+The dashboard is not loading correctly,Technical Support
+The application stopped responding,Technical Support
+I cannot connect to the service,Technical Support
+The system keeps timing out,Technical Support
+The search feature is not working,Technical Support
+My application displays a blank screen,Technical Support
+I forgot my password and cannot log in,Account Access
+My account is locked,Account Access
+I cannot reset my account password,Account Access
+I am not receiving the login verification code,Account Access
+My username is not recognized,Account Access
+I need help changing my account email,Account Access
+I cannot access my profile,Account Access
+My login credentials are not working,Account Access
+How can I enable two factor authentication?,Account Access
+I am unable to sign in to my account,Account Access
+My account access has been suspended,Account Access
+I need to recover my account,Account Access
+My order has not arrived yet,Order & Delivery
+I received the wrong product,Order & Delivery
+Where can I track my shipment?,Order & Delivery
+My package was delivered to the wrong address,Order & Delivery
+My delivery is delayed,Order & Delivery
+I want to cancel my order,Order & Delivery
+The package arrived damaged,Order & Delivery
+I received only part of my order,Order & Delivery
+When will my order be shipped?,Order & Delivery
+My tracking number is not updating,Order & Delivery
+The delivery driver could not find my address,Order & Delivery
+I need to change my shipping address,Order & Delivery
