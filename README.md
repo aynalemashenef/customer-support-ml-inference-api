@@ -2,5 +2,5 @@
 
 
 
-\[View Editable Mermaid Source](docs/architecture.mmd)
+\[View Editable Mermaid Source](docs/customer-support-ml-inference.mmd)
 
