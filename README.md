@@ -1,4 +1,4 @@
-!\[AWS ML Inference API Architecture](docs/architecture.png)
+!\[AWS ML Inference API Architecture](docs/customer-support-ml-inference.png)
 
 
 
