@@ -1,4 +1,2 @@
-docs/customer-support-ml-inference.mmd
-
-
+docs/customer-support-ml-inference.md
 
