@@ -1,1 +1,2 @@
-!\[Architecture Diagram](docs/customer-support-ml-inference.png)
+<img src="docs/customer-support-ml-inference.png" alt="Architecture Diagram">
+
