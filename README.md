@@ -1,2 +1,2 @@
-!\[Architecture Diagram](docs/customer-support-ml-inference.md)
+!\[Architecture Diagram](docs/customer-support-ml-inference.png)
 
