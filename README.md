@@ -1,6 +1,4 @@
-!\[AWS ML Inference API Architecture](docs/customer-support-ml-inference.png)
+docs/customer-support-ml-inference.mmd
 
 
-
-\[View Editable Mermaid Source](docs/customer-support-ml-inference.mmd)
 
